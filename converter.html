@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Convert DOCX, XLSX, and PDF files locally on your computer with ToolVibe.">
+<meta name="theme-color" content="#10291f">
+<title>Local Document Converter | ToolVibe</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script src="/js/theme.js"></script>
+<link rel="stylesheet" href="/css/style.css">
+<script defer src="/js/main.js"></script>
+<script defer src="/converter.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-12h-7l1-8Z"/></symbol>
+  <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol>
+  <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><nav class="nav shell" aria-label="Main navigation">
+  <a class="brand" href="/"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
+  <div class="nav-actions"><button class="theme" type="button" data-theme-button aria-label="Change color theme"><svg class="icon" aria-hidden="true"><use href="#icon-moon"/></svg></button></div>
+</nav></header>
+<main id="main" class="tool-main shell">
+  <h1 class="title">Local Document Converter</h1>
+  <p class="intro">Convert Word, Excel, and PDF files locally on 127.0.0.1. Files are processed in temporary directories on your computer.</p>
+  <section class="widget stack" aria-label="Document converter">
+    <form class="stack">
+      <label class="field">Conversion
+        <select id="operation">
+          <option value="word-pdf">Word (.docx) to PDF</option>
+          <option value="excel-pdf">Excel (.xlsx) to PDF</option>
+          <option value="pdf-word">PDF to Word (.docx)</option>
+          <option value="pdf-excel">PDF to Excel (.xlsx)</option>
+        </select>
+      </label>
+      <p class="notice" id="mode-note"></p>
+      <label class="field">Document
+        <input id="file" type="file" accept=".docx" required aria-describedby="file-limits">
+        <small id="file-limits">Maximum 25 MB. PDFs must have 1–50 pages and no password protection.</small>
+      </label>
+      <div class="actions">
+        <button class="btn" type="submit">Convert</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <noscript><p>Enable JavaScript to use the local document converter.</p></noscript>
+    </form>
+    <div id="result" class="stack" hidden>
+      <div class="actions">
+        <a class="btn" id="download">Download converted file</a>
+      </div>
+      <iframe id="preview" title="Converted PDF preview" style="width:100%;height:560px;border:1px solid var(--border);border-radius:12px;background:#fff" hidden></iframe>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+  <a class="brand" href="/"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
+  <p class="footer-copy">Local converter running on 127.0.0.1</p>
+</div></footer>
+</body>
+</html>
