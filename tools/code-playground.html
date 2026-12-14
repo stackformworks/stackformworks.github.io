@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4210771883206639" crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Test HTML, CSS, and JavaScript in your browser. Switch between desktop and mobile previews, read console logs, and download a standalone HTML file.">
@@ -72,16 +73,26 @@
 <article class="article">
   <h2>How to use the playground</h2>
   <ol>
-    <li>Paste a snippet or a complete HTML document in the HTML tab. A complete document can include its own inline styles and scripts.</li>
-    <li>Use the CSS and JavaScript tabs to add extra styles and code. CSS from its tab is added after the HTML document's head styles. JavaScript from its tab runs after the HTML content is parsed.</li>
-    <li>Select Run code. Use Mobile to check the layout in a viewport up to 390 pixels wide, and check the console for logs and errors.</li>
-    <li>Choose Download HTML to save your current edits as a single file.</li>
+    <li>Paste a snippet or a complete HTML document in the <strong>HTML</strong> tab. A complete document can include its own inline styles and scripts.</li>
+    <li>Use the <strong>CSS</strong> and <strong>JavaScript</strong> tabs to add extra styles and behavior. CSS from its tab is injected after the HTML document's head styles, and JavaScript runs after the HTML content is parsed.</li>
+    <li>Select <strong>Run code</strong> to render the output in the isolated preview pane. Switch between <strong>Desktop</strong> and <strong>Mobile</strong> to test responsive layouts in a narrow 390-pixel viewport.</li>
+    <li>Inspect the <strong>Console</strong> panel below for <code>console.log</code>, warnings, and runtime JavaScript errors, or choose <strong>Download HTML</strong> to save your project as a single standalone file.</li>
   </ol>
+  <h2>Key features and benefits</h2>
+  <ul>
+    <li><strong>Sandboxed Execution:</strong> Your HTML, CSS, and JavaScript run inside an isolated preview frame so you can safely test DOM scripts, CSS layouts, and interactive widgets without affecting the main page.</li>
+    <li><strong>Built-In Console Capture:</strong> View <code>log</code>, <code>info</code>, <code>warn</code>, <code>debug</code>, and uncaught error messages directly below the preview without opening browser developer tools.</li>
+    <li><strong>Responsive Testing &amp; Single-File Export:</strong> Toggle between Desktop and Mobile widths in one click and download a self-contained <code>.html</code> file whenever your prototype is ready.</li>
+  </ul>
   <h2>Example: test a button before embedding it</h2>
   <p>Paste <code>&lt;button id="demo"&gt;Click me&lt;/button&gt;</code> in the HTML tab. In the JavaScript tab, replace the sample code with <code>document.querySelector('#demo').onclick = () =&gt; console.log('Clicked');</code>. Select <strong>Run code</strong> and click the button in the preview to check the console output.</p>
-  <p>Switch to <strong>Mobile</strong> to check whether the button fits a narrow viewport. Use <strong>Download HTML</strong> to save the HTML, CSS, and JavaScript together.</p>
+  <p>Switch to <strong>Mobile</strong> to verify whether the button fits cleanly on a phone screen. Use <strong>Download HTML</strong> to save the combined HTML, CSS, and JavaScript together.</p>
   <h2>Previewing an embed</h2>
-  <p>Paste your embed HTML and check the layout before adding it to a site builder. The preview blocks external scripts, stylesheets, images, and embedded frames. Use inline CSS, inline JavaScript, or data URL images for a standalone test. The destination site can apply its own rules to embedded code.</p>
+  <p>Paste your embed HTML and check the layout before adding it to a CMS or site builder. For security, the preview blocks external scripts, external stylesheets, remote images, and nested frames. Use inline CSS, inline JavaScript, or data URL images for a standalone test. Keep in mind that the destination website may apply its own theme styles or Content Security Policy rules to embedded code.</p>
+  <h2>Frequently asked questions</h2>
+  <details><summary>Is my code saved or uploaded to a server?</summary><p>No. Everything runs locally in your browser tab. Download your HTML file before closing the page if you want to keep your work.</p></details>
+  <details><summary>Why are external CDN scripts or images blocked in the preview?</summary><p>The preview runs in a restricted sandbox that blocks external network requests so untrusted snippets cannot make outside connections. Use inline code for self-contained prototypes.</p></details>
+  <details><summary>What can I build in the Code Playground?</summary><p>You can prototype landing page sections, CSS grid or flexbox layouts, interactive forms, calculators, SVG animations, and embeddable widgets before deploying them to your own site.</p></details>
 </article>
 </main>
 <footer class="footer"><div class="shell footer-inner">
