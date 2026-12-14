@@ -178,8 +178,12 @@ class LocalConverter(BaseHTTPRequestHandler):
         if not self.allowed_host():
             self.fail('Open the converter on localhost.', 403)
             return
-        files = {'/': ('index.html', 'text/html; charset=utf-8'),
-                 '/converter.js': ('converter.js', 'text/javascript; charset=utf-8')}
+        files = {'/': ('converter.html', 'text/html; charset=utf-8'),
+                 '/converter.js': ('converter.js', 'text/javascript; charset=utf-8'),
+                 '/css/style.css': ('css/style.css', 'text/css; charset=utf-8'),
+                 '/js/theme.js': ('js/theme.js', 'text/javascript; charset=utf-8'),
+                 '/js/main.js': ('js/main.js', 'text/javascript; charset=utf-8'),
+                 '/assets/favicon.svg': ('assets/favicon.svg', 'image/svg+xml')}
         entry = files.get(urlparse(self.path).path)
         if entry:
             self.send_bytes((BASE / entry[0]).read_bytes(), entry[1])
