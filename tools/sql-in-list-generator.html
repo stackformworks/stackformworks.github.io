@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4210771883206639" crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Turn an Excel column or pasted list into a SQL IN clause. Remove duplicates, keep leading zeros, and safely quote apostrophes for the selected SQL mode.">
@@ -64,18 +65,26 @@
 <article class="article">
 <h2>How to generate an SQL IN list</h2>
 <ol>
-  <li>Copy a single Excel column or paste a list of values. Keep Lines and tabs selected when a value contains a comma.</li>
-  <li>Use a text format for order numbers, tracking IDs, or values with leading zeros. Choose Numbers only when the database column stores numeric values.</li>
-  <li>Select Generate SQL list. Copy the output and place it after the column name in your WHERE clause, such as <code>WHERE OrderNo IN ('FS412009', 'FS412011')</code>.</li>
+  <li>Copy a single Excel or Google Sheets column, or paste a raw list of IDs into the input box. Keep <strong>Lines and tabs</strong> selected if any value contains a comma.</li>
+  <li>Choose <strong>Text</strong> for order numbers, tracking IDs, or codes with leading zeros. Choose <strong>Numbers</strong> only when the target database column stores numeric values.</li>
+  <li>Leave <strong>Remove duplicates</strong> checked to clean repeated entries, and toggle <strong>One value per output line</strong> if you prefer a vertical list for long queries.</li>
+  <li>Select <strong>Generate SQL list</strong>, then click <strong>Copy SQL</strong> and paste it after the column name in your query, such as <code>WHERE OrderNo IN ('FS412009', 'FS412011')</code>.</li>
 </ol>
+<h2>Key features and benefits</h2>
+<ul>
+  <li><strong>Spreadsheet-Ready Formatting:</strong> Converts pasted spreadsheet columns into valid SQL <code>IN (...)</code> clauses in one click without manual find-and-replace.</li>
+  <li><strong>Safe Escaping &amp; Leading Zero Preservation:</strong> Wraps text values in single quotes, doubles embedded apostrophes, and preserves leading zeros in IDs like <code>000421</code>.</li>
+  <li><strong>Client-Side Privacy:</strong> All formatting happens locally in your browser. Order numbers, customer IDs, and internal records never leave your computer.</li>
+</ul>
 <h2>Example: paste order numbers from Excel</h2>
 <p>If your column contains <code>FS412009</code>, <code>FS412011</code>, and <code>FS412009</code> again, leave <strong>Remove duplicates</strong> enabled. The tool produces <code>IN ('FS412009', 'FS412011')</code>. Add it after your column name, for example <code>WHERE OrderNo IN ('FS412009', 'FS412011')</code>.</p>
-<p>Keep <strong>Text</strong> selected for codes like <code>000421</code> so the leading zeros stay in the result. If your database column is numeric, choose <strong>Numbers</strong> to generate a list such as <code>IN (421, 422)</code>.</p>
+<p>Keep <strong>Text</strong> selected for codes like <code>000421</code> so the leading zeros stay in the result. If your database column is numeric, choose <strong>Numbers</strong> to generate an unquoted list such as <code>IN (421, 422)</code>.</p>
 <h2>Quotes and duplicates</h2>
-<p>The tool trims surrounding whitespace and skips blank entries. Duplicates are compared as typed after trimming, and their first occurrence stays in place. Text values are wrapped in single quotes, and embedded apostrophes are doubled. Use the MySQL text option when the server treats backslashes as escapes. Use standard SQL text mode if MySQL runs with <code>NO_BACKSLASH_ESCAPES</code>.</p>
+<p>The tool trims surrounding whitespace and skips blank entries. Duplicates are compared as typed after trimming, and their first occurrence stays in place. Text values are wrapped in single quotes, and embedded apostrophes are doubled. Use the MySQL text option when the server treats backslashes as escapes, or standard SQL text mode if MySQL runs with <code>NO_BACKSLASH_ESCAPES</code>.</p>
 <h2>Frequently asked questions</h2>
 <details><summary>Does it read quoted CSV?</summary><p>The comma option treats every comma as a separator. If a value contains a comma, paste that value on its own line and use Lines and tabs.</p></details>
-<details><summary>Can this tool run my query?</summary><p>The tool only formats a list for copying. In application code, bind user-supplied values with prepared statements. Check generated lists before using them in your own query.</p></details>
+<details><summary>Can this tool run my query?</summary><p>The tool only formats a list for copying and has no connection to your database. In application code, always bind user-supplied values with prepared statements.</p></details>
+<details><summary>Which SQL databases are supported?</summary><p>The generated <code>IN (...)</code> syntax works with PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, Oracle, and BigQuery.</p></details>
 </article>
 </main>
 <footer class="footer"><div class="shell footer-inner">
