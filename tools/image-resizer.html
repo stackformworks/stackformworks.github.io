@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4210771883206639" crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Resize a JPG, PNG, or WebP to custom dimensions or use a social media preset. Fit, center crop, or stretch your image in your browser.">
@@ -78,19 +79,20 @@
 <article class="article">
 <h2>How to resize an image</h2>
 <ol>
-  <li>Choose a JPG, PNG, or WebP image. ToolVibe shows its width and height after opening it.</li>
-  <li>Choose a preset or enter dimensions in pixels. For example, enter 1080 × 1080 for a square post.</li>
-  <li>Pick a resize mode and file format, then select Resize image. Check the preview and the actual output dimensions before downloading.</li>
+  <li>Choose a JPG, PNG, or WebP image up to 40 MB. ToolVibe displays its original pixel width and height immediately after opening it.</li>
+  <li>Select a social media or standard preset (such as Square post 1080 × 1080, Portrait 1080 × 1350, Vertical story 1080 × 1920, or Landscape 1920 × 1080), or enter custom width and height values in pixels.</li>
+  <li>Pick a resize mode (<strong>Fit within bounds</strong>, <strong>Center crop</strong>, or <strong>Stretch</strong>) and choose your output format (PNG, JPG, or WebP).</li>
+  <li>Select <strong>Resize image</strong>, inspect the preview and exact output dimensions, and click <strong>Download image</strong> to save the new file.</li>
 </ol>
 <h2>Pick the right resize mode</h2>
-<p><strong>Fit within bounds</strong> keeps the whole image and fits it inside your requested width and height. If the shapes differ, one output dimension will be smaller. <strong>Center crop</strong> fills the exact size by trimming the edges around the center. <strong>Stretch</strong> also gives the exact size, but can change how people or objects look.</p>
+<p><strong>Fit within bounds</strong> keeps the entire image intact and scales it proportionally inside your requested width and height. If the source aspect ratio differs from your target box, one output dimension will be smaller than the maximum bound. <strong>Center crop to size</strong> fills the exact target width and height by scaling proportionally and trimming equal amounts from the outer edges. <strong>Stretch to size</strong> forces the image into the exact dimensions without cropping, which can distort faces or circular objects if the aspect ratio changes.</p>
 <h2>Example: resize a landscape photo to 1080 × 1080</h2>
-<p>For a 1920 × 1080 source photo, choose the <strong>Square post</strong> preset and <strong>Center crop to size</strong> to export an exact 1080 × 1080 square. The center stays in frame and the left and right edges are trimmed. To keep the whole photo, choose <strong>Fit within bounds</strong>. This example then exports at 1080 × 608 pixels after rounding.</p>
-<p>When your image already has the right dimensions and you mainly need a smaller file, use the <a href="image-compressor.html">Image Compressor</a> to compare the size at different quality settings.</p>
+<p>For a 1920 × 1080 source photo, choose the <strong>Square post</strong> preset and <strong>Center crop to size</strong> to export an exact 1080 × 1080 square. The center subject stays in frame while the left and right edges are trimmed evenly. To keep the entire wide shot without cropping, choose <strong>Fit within bounds</strong> instead—this exports at 1080 × 608 pixels after rounding.</p>
+<p>When your image already has the right pixel dimensions and you mainly need a smaller file size for faster page loads or email attachments, use the <a href="image-compressor.html">Image Compressor</a> to compare quality settings.</p>
 <h2>Frequently asked questions</h2>
-<details><summary>How do I keep transparency?</summary><p>Choose PNG or WebP with a transparent source. JPG fills transparent areas with white.</p></details>
-<details><summary>Can I improve image quality by enlarging it?</summary><p>Enlarging an image gives it more pixels. Existing details may look softer at the new size.</p></details>
-<details><summary>Where is the image processed?</summary><p>Your browser opens, resizes, and exports it. The image is kept on your device. The result is a still image, so animated WebP files export as a single frame.</p></details>
+<details><summary>How do I keep transparency?</summary><p>Choose PNG or WebP when starting with a transparent image. Exporting to JPG automatically fills transparent regions with a solid white background.</p></details>
+<details><summary>Can I improve image quality by enlarging it?</summary><p>Enlarging an image adds pixels, but it cannot invent fine detail that was not in the original photo. Large upscales may appear softer at 100% zoom.</p></details>
+<details><summary>Where is the image processed?</summary><p>Your browser opens, resizes, and exports the file locally on your device. Nothing is uploaded. Because canvas export produces a still frame, animated WebP files export as a single static image.</p></details>
 </article>
 </main>
 <footer class="footer"><div class="shell footer-inner">
