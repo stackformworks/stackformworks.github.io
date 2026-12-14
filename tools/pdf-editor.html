@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4210771883206639" crossorigin="anonymous"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Edit existing PDF text, add highlights or a signature, and organize pages in your browser.">
@@ -62,11 +63,29 @@
     </div>
   </div>
 </section>
-<article class="article"><h2>How to edit a PDF</h2>
-<p>Open a PDF and choose a page. Choose Edit existing text, select a text run, enter the new text, and apply the replacement. You can also add text, highlights, or a signature and organize pages. Undo restores the last edit. Download saves a new copy.</p>
+<article class="article">
+<h2>How to edit a PDF</h2>
+<ol>
+  <li>Choose a PDF file from your device. The first page renders immediately in the interactive preview canvas.</li>
+  <li>Use the page navigation controls to move between pages, rotate a page, reorder pages earlier or later, or delete unwanted pages.</li>
+  <li>Select an editing mode: choose <strong>Edit existing text</strong> to select and replace detected text runs, <strong>Add text</strong> to place new labels or notes, <strong>Highlight</strong> to mark important passages, or <strong>Draw / Signature</strong> to sign directly on the page.</li>
+  <li>Use <strong>Undo</strong> at any time to revert your last change, and select <strong>Save PDF</strong> to export a new copy to your device.</li>
+</ol>
+<h2>Key features and browser privacy</h2>
+<ul>
+  <li><strong>Local Processing with WebAssembly:</strong> PDF rendering and editing run inside your browser using self-hosted PDF.js and <code>pdf-lib</code>. Your documents are never sent to a remote server.</li>
+  <li><strong>Selectable Text Replacement:</strong> On supported text-based PDFs, replacing existing text keeps the surrounding layout intact and preserves selectable text using the original font where available.</li>
+  <li><strong>Multilingual &amp; Annotation Support:</strong> Add new text (including Sinhala script), draw freehand signatures, highlight key lines, and reorganize multi-page documents without installing desktop software.</li>
+</ul>
 <h2>What this editor supports</h2>
-<p>Existing text can be replaced in supported text-based PDFs. Replacement uses the original font, stays selectable, and keeps the surrounding layout. Scanned pages, some embedded fonts, and text split across multiple runs may have no editable text. The Add text tool also supports Sinhala. Downloading edits can invalidate digital signatures.</p>
-<p>Need to combine separate documents? Use <a href="merge-pdf.html">Merge PDF</a>.</p></article>
+<p>Existing text can be replaced in supported text-based PDFs. Replacement uses the original font, stays selectable, and keeps the surrounding layout. Scanned pages, some embedded fonts, and text split across multiple runs may have no editable text. The Add text tool also supports Sinhala. Downloading edits can invalidate existing digital signatures.</p>
+<p>Need to combine separate documents into one file first? Use <a href="merge-pdf.html">Merge PDF</a>.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>Why does "Edit existing text" not detect text on some PDFs?</summary><p>Scanned documents and image-only PDFs contain flat images rather than selectable text runs. Some PDFs also use custom font encodings or split words across multiple fragments. You can still use Add text, Highlight, and Signature tools on those pages.</p></details>
+<details><summary>Are my PDFs uploaded anywhere?</summary><p>No. Rendering, text replacement, annotations, and final PDF generation all happen locally in your browser.</p></details>
+<details><summary>Will editing a signed PDF keep the digital signature valid?</summary><p>No. Modifying and re-saving a PDF changes its file contents, which invalidates cryptographic digital signatures.</p></details>
+<details><summary>What can I do with the page organizer controls?</summary><p>You can rotate sideways scanned pages by 90 degrees, move pages earlier or later in the document, and delete blank or unwanted pages before exporting your final PDF.</p></details>
+</article>
 </main>
 <footer class="footer"><div class="shell footer-inner">
 <a class="brand" href="../index.html"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
