@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4210771883206639" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Learn how to spot and fix common JSON syntax errors, format API responses cleanly, and decide when to minify JSON payloads.">
+<meta name="theme-color" content="#10291f">
+<title>JSON Formatting Best Practices &amp; Common Syntax Errors | ToolVibe Blog</title>
+<link rel="canonical" href="https://stackformworks.github.io/blog/json-formatting-best-practices.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script src="../js/theme.js"></script>
+<link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-12h-7l1-8Z"/></symbol><symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol><symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><nav class="nav shell" aria-label="Main navigation">
+  <a class="brand" href="../index.html"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
+  <div class="nav-actions"><a href="../index.html#tools">Tools</a><a href="index.html" aria-current="page">Blog</a><a href="../pages/about.html">About</a><button class="theme" type="button" data-theme-button aria-label="Change color theme"><svg class="icon" aria-hidden="true"><use href="#icon-moon"/></svg></button></div>
+</nav></header>
+<main id="main" class="shell post-shell">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg><a href="index.html">Blog</a><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg><span>Developer Guide</span></nav>
+  <header class="post-header">
+    <span class="blog-tag">Developer Guide</span>
+    <h1>JSON Formatting Best Practices &amp; Common Syntax Errors Explained</h1>
+    <div class="post-meta"><span>By ToolVibe Editorial</span><span>•</span><span>5 min read</span></div>
+  </header>
+  <article class="post-body">
+    <h2>Why JSON is stricter than JavaScript</h2>
+    <p>JavaScript Object Notation (JSON) looks almost identical to a JavaScript object literal, which is why developers frequently trip over small syntax differences when hand-editing config files like <code>package.json</code>, <code>tsconfig.json</code>, or REST API payloads.</p>
+    <h2>The 4 most frequent JSON syntax errors</h2>
+    <ol>
+      <li><strong>Trailing commas:</strong> Leaving a comma after the last property in an object or the last item in an array is valid in modern JavaScript, but strictly invalid in JSON.</li>
+      <li><strong>Single quotes:</strong> JSON requires double quotes (<code>"key": "value"</code>) for both keys and string values.</li>
+      <li><strong>Comments:</strong> Standard JSON does not support <code>//</code> or <code>/* */</code> comments.</li>
+      <li><strong>Unescaped control characters:</strong> Raw line breaks inside a string value must be escaped as <code>\n</code>.</li>
+    </ol>
+    <pre><code>// Invalid JSON
+{
+  'name': 'ToolVibe',
+  "active": true,
+}
+
+// Valid JSON
+{
+  "name": "ToolVibe",
+  "active": true
+}</code></pre>
+    <h2>Pretty-printing vs. Minifying</h2>
+    <p>Use 2-space indentation and sorted keys during development so pull requests and diffs stay clean. In production APIs, minify JSON to strip whitespace and reduce transfer size. You can validate, sort, and minify payloads safely without uploading them to a server using our <a href="../tools/json-formatter.html">JSON Formatter &amp; Validator</a>.</p>
+  </article>
+<div class="ad-slot" aria-label="Advertisement"><span class="ad-slot-label">Advertisement</span>
+<script>
+  atOptions = {
+    'key' : 'a0880b106f2ba3e750b8cbda10980f09',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/a0880b106f2ba3e750b8cbda10980f09"></script>
+</div>
+<div class="ad-slot" aria-label="Advertisement"><span class="ad-slot-label">Sponsored</span>
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/803e579234fd7119c6cff496112db6b0"></script>
+<div id="container-803e579234fd7119c6cff496112db6b0"></div>
+</div>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+<a class="brand" href="../index.html"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
+<nav class="footer-nav" aria-label="Site information"><a href="index.html">Blog</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy Policy</a><a href="../pages/terms.html">Terms &amp; Conditions</a></nav>
+</div></footer>
+</body>
+</html>
