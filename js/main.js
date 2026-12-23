@@ -56,3 +56,16 @@ if (search) {
   });
   updateDirectory();
 }
+
+// Smooth scroll-to-top button for long tool & blog pages
+const scrollBtn = document.createElement('button');
+scrollBtn.type = 'button';
+scrollBtn.className = 'scroll-top';
+scrollBtn.setAttribute('aria-label', 'Back to top');
+scrollBtn.title = 'Back to top';
+scrollBtn.innerHTML = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>';
+document.body.appendChild(scrollBtn);
+window.addEventListener('scroll', () => {
+  scrollBtn.classList.toggle('visible', window.scrollY > 360);
+}, { passive: true });
+scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
