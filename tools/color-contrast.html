@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4210771883206639" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Check WCAG 2.1 AA and AAA color contrast ratios and generate accessible 5-shade color palettes for web and UI design.">
+<meta name="theme-color" content="#10291f">
+<title>Color Contrast Checker &amp; Palette Generator | ToolVibe</title>
+<link rel="canonical" href="https://stackformworks.github.io/tools/color-contrast.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script src="../js/theme.js"></script>
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Color Contrast Checker & Palette Generator","description":"Verify WCAG AA/AAA text contrast ratios and generate matching color palettes.","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script defer src="../js/main.js"></script>
+<script defer src="../js/color-contrast.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="icon-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-12h-7l1-8Z"/></symbol><symbol id="icon-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m3 17 5-4 4 4 4-5 5 5"/></symbol><symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol><symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></symbol><symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><nav class="nav shell" aria-label="Main navigation">
+  <a class="brand" href="../index.html"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
+  <div class="nav-actions"><a href="../index.html#tools">Tools</a><a href="../blog/index.html">Blog</a><a href="../pages/about.html">About</a><button class="theme" type="button" data-theme-button aria-label="Change color theme"><svg class="icon" aria-hidden="true"><use href="#icon-moon"/></svg></button></div>
+</nav></header>
+<main id="main" class="tool-main shell">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../index.html#tools">All tools</a><svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg><span>Design &amp; UI</span></nav>
+<div class="tool-title"><span class="tile design"><svg class="icon" aria-hidden="true"><use href="#icon-image"/></svg></span><h1 class="title">Color Contrast &amp; Palette Tool</h1></div>
+<p class="intro">Test text readability against WCAG 2.1 AA/AAA accessibility standards and generate a matching 5-step color scale.</p>
+<div class="tool-layout">
+<section class="widget">
+<h2>Contrast checker</h2>
+<div class="stack">
+  <div class="split">
+    <label class="field">Text color (Foreground)
+      <div class="actions">
+        <input type="color" id="fg-picker" value="#10291f" style="width:52px;height:43px;padding:2px">
+        <input type="text" id="fg-hex" value="#10291f" maxlength="7" aria-label="Foreground hex">
+      </div>
+    </label>
+    <label class="field">Background color
+      <div class="actions">
+        <input type="color" id="bg-picker" value="#f5f7f4" style="width:52px;height:43px;padding:2px">
+        <input type="text" id="bg-hex" value="#f5f7f4" maxlength="7" aria-label="Background hex">
+      </div>
+    </label>
+  </div>
+  <div class="actions">
+    <button type="button" class="btn secondary" id="btn-swap">Swap colors</button>
+    <button type="button" class="btn secondary" id="btn-random">Random accessible pair</button>
+  </div>
+  <div class="contrast-box" id="contrast-preview">
+    <strong style="font-size:1.5rem;display:block">Accessible typography preview</strong>
+    <p id="preview-sub" style="margin-top:6px;color:inherit">Good contrast makes interfaces comfortable to read on phones, laptops, and outdoor screens.</p>
+    <div style="margin-top:14px;font-size:1.25rem;font-weight:800">Contrast Ratio: <span id="ratio-value">14.2 : 1</span></div>
+    <div class="contrast-badges" id="wcag-badges"></div>
+  </div>
+  <div>
+    <h3 style="margin-bottom:10px;font-size:1rem">Generated 5-shade palette (from foreground)</h3>
+    <div class="swatch-grid" id="palette-grid"></div>
+  </div>
+  <p class="status" id="color-status" role="status"></p>
+</div>
+</section>
+<aside class="aside">
+<h2>WCAG targets</h2>
+<p><strong>AA Normal text:</strong> 4.5 : 1<br><strong>AA Large text:</strong> 3.0 : 1<br><strong>AAA Normal text:</strong> 7.0 : 1</p>
+<nav aria-label="Related tools">
+  <a href="image-compressor.html">Image Compressor</a>
+  <a href="image-resizer.html">Image Resizer</a>
+  <a href="code-playground.html">Code Playground</a>
+</nav>
+<div class="ad-sidebar ad-desktop-only" aria-label="Advertisement">
+<span class="ad-slot-label">Advertisement</span>
+<script>
+  atOptions = {
+    'key' : '2a18225a9dc352c76cdfd9f015b5c1ef',
+    'format' : 'iframe',
+    'height' : 300,
+    'width' : 160,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/2a18225a9dc352c76cdfd9f015b5c1ef"></script>
+<script>
+  atOptions = {
+    'key' : '81b42ed23b7910dd356b58d90092fcb8',
+    'format' : 'iframe',
+    'height' : 600,
+    'width' : 160,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/81b42ed23b7910dd356b58d90092fcb8"></script>
+</div>
+</aside>
+</div>
+<article class="article">
+<h2>Why color contrast matters for SEO and UX</h2>
+<p>Readable contrast is a core requirement of the Web Content Accessibility Guidelines (WCAG 2.1). Low-contrast text forces visitors to squint on mobile screens and directly hurts Lighthouse accessibility scores.</p>
+<h2>How contrast ratio is calculated</h2>
+<p>The ratio compares the relative luminance of the lighter color against the darker color using the standard sRGB formula, producing a score from <code>1:1</code> (identical colors) up to <code>21:1</code> (pure black on pure white).</p>
+</article>
+<div class="ad-slot" aria-label="Advertisement"><span class="ad-slot-label">Advertisement</span>
+<script>
+  atOptions = {
+    'key' : 'b4c4114a6a03d8e5849b0cab6a6fd415',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/b4c4114a6a03d8e5849b0cab6a6fd415"></script>
+</div>
+<div class="ad-slot" aria-label="Advertisement"><span class="ad-slot-label">Sponsored</span>
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/803e579234fd7119c6cff496112db6b0"></script>
+<div id="container-803e579234fd7119c6cff496112db6b0"></div>
+</div>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+<a class="brand" href="../index.html"><span class="brand-symbol"><svg class="icon" aria-hidden="true"><use href="#icon-bolt"/></svg></span>ToolVibe</a>
+<nav class="footer-nav" aria-label="Site information"><a href="../blog/index.html">Blog</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../pages/privacy-policy.html">Privacy Policy</a><a href="../pages/terms.html">Terms &amp; Conditions</a></nav>
+</div></footer>
+</body>
+</html>
